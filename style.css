@@ -1,0 +1,174 @@
+ *{
+    box-sizing: border-box;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}   
+
+            .logo img{
+                width: 60px;
+                height: 40px;
+            }
+            .page{
+                background-color: bisque;
+                min-height: 100vh;
+            }
+            .container{
+                display: flex;
+                /* justify-content: flex-start; */
+                justify-content: space-between;
+                align-items: center;
+                gap: 20px;
+                background-color: aqua;
+                min-height:50px;
+                
+                padding:10px 20px;
+
+            }
+            .search input{
+                                padding:8px;
+                                border-radius:5px;
+                                border:1px solid gray;
+                            }
+                 .nav-links a{
+                            text-decoration:none;
+                            color:black;
+                            margin-right:20px;
+                        }
+            .nav-links a:hover{
+                    color:orangered;
+                        }
+            .menu-icon{
+                    display:none
+                }
+                .maincard{
+                    display: flex;
+                    justify-content: space-around;
+                    align-items: center;
+                    padding: 10px 20px;
+                    width:100%;
+                    min-height: 100px;
+                    background-color: antiquewhite;
+
+                }
+                .maincard img{
+                    width: 100%;
+                   max-width: 400px;
+                    height:auto;
+                    cursor: pointer;
+                     transition:transform 0.3s;
+
+                    
+                }
+                .maincard img:hover{
+                    transform: scale(1.1);
+                  
+                }
+                .maincard-details button{
+                        background-color:orange;
+                        padding:10px;
+                        cursor: pointer;
+                        margin-right:10px;
+                        border:none;
+                        border-radius:5px;
+                        
+                }
+                .maincard-details button:hover{
+                    background-color: orangered;
+                }
+
+                .related-cards{
+                    background-color: beige;
+                    display: flex;
+                    padding: 10px 20px;
+                     flex-wrap:wrap;
+                    gap: 10px;
+                }
+                .cards{
+                 /* width: 23%; */
+                 flex:1 1 250px;
+                
+                        }
+                        
+                .related-cards img{
+                    border: 1px solid black;
+                    aspect-ratio:1/1;
+                    object-fit:cover;
+                   
+                    /* height: 300px; */
+                    width: 100%;
+                    /* max-width: 250px; */
+                    /* width: 200px; */
+                  cursor: pointer;
+                    /* object-fit: cover; */
+                    transition: transform 0.3s,box-shadow 0.3s;
+                    
+                }
+                .related-cards img:hover{
+                    transform: scale(1.1); box-shadow: 0px 10px 30px gray;
+
+                }
+                .footer{
+                     background-color: azure;
+                }
+                .footer-content{
+                    background-color: azure;
+                    display: flex;
+                    /* gap :40px; */
+                    align-items: center;
+                    justify-content: space-evenly;
+                    padding: 20px;
+                    flex-wrap: wrap;
+
+                }
+                .sections{
+                        margin: 40px;
+                        
+                        
+                }
+                .copyright{
+                    text-align: center;
+                }
+                nav.sections{
+                    display: flex;
+                    flex-direction: column;
+                }
+            
+            @media(max-width:768px){
+                .cart{
+                    margin-left: auto;
+                }
+                
+                .container{
+                align-items: center;}
+                .search{
+                    display: none;
+                }
+                .nav-links{
+                    display: none;
+                }
+                .login{
+                    display:none;
+                }
+                .menu-icon{
+                    display: block;
+                }
+                .maincard{
+                    flex-direction: column;
+                }
+                .cards{
+                   flex:1 1 100%;
+                }
+                .footer-content{
+                    flex-direction: column;
+                    align-items: flex-start;
+                    /* margin-right: auto; */
+                }
+                /* .sections{
+                    align-items: flex-start;
+                } */
+                .copyright{
+                    text-align: center;
+                }
+                
+
+            }
+           
